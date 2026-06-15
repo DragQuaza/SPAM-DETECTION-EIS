@@ -127,7 +127,7 @@ Dense (1 Sigmoid)
 ## Clone Repository
 
 ```bash
-git clone https://github.com/DragQuaza/Spam-Detection.git
+git clone https://github.com/DragQuaza/SPAM-DETECTION-EIS.git
 cd Spam-Detection
 ```
 
