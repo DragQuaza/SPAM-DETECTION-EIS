@@ -127,7 +127,7 @@ Dense (1 Sigmoid)
 ## Clone Repository
 
 ```bash
-git clone https://github.com/Codeblitz-Ankit/Spam-Detection.git
+git clone https://github.com/DragQuaza/Spam-Detection.git
 cd Spam-Detection
 ```
 
@@ -364,6 +364,6 @@ ls -la models/
 
 # Author
 
-Ankit Koli
+DragQuaza
 
 Federated Learning • Android • FastAPI • TensorFlow Lite • Privacy-Preserving AI
